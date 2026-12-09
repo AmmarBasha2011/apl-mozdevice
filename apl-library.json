@@ -1,20 +1,20 @@
 {
-  "name": "mozdevice",
-  "package": "mozdevice",
-  "version": "1.0.0",
-  "title": "مكتبة mozdevice — مكتبة mozdevice للغة APL للغة APL",
-  "description": "مكتبة mozdevice للغة APL. كلمات عربية للغة APL تلف حزمة mozdevice.",
-  "entry": "mozdevice_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mozdevice"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mozdevice"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mozdevice"
+ "name": "mozdevice",
+ "package": "mozdevice",
+ "version": "1.0.0",
+ "title": "مكتبة mozdevice للغة APL",
+ "description": "مكتبة mozdevice للغة APL. كلمات عربية للغة APL تلف حزمة mozdevice.",
+ "entry": "mozdevice_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mozdevice"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mozdevice"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mozdevice"
 }
