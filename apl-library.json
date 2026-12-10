@@ -3,7 +3,7 @@
  "package": "mozdevice",
  "version": "1.0.0",
  "title": "مكتبة mozdevice للغة APL",
- "description": "مكتبة mozdevice للغة APL. كلمات عربية للغة APL تلف حزمة mozdevice.",
+ "description": "إدارة أجهزة أندرويد عبر ADB بأسماء عربية: العمليات وأخطاؤها.",
  "entry": "mozdevice_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
